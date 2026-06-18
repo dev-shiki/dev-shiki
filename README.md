@@ -1,212 +1,140 @@
 <div align="center">
   <img src="https://github.com/dev-shiki/dev-shiki/blob/main/assets/profile-banner.png?raw=true" alt="Nanda Leo Ardana Profile Banner" width="100%">
   
-  <!-- Dynamic Typing Animation -->
+  <br/>
+  
   <h1>
     <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" height="30px" />
     Hi, I'm Nanda Leo Ardana!
   </h1>
   
-  <!-- Animated Subtitle -->
   <p>
     <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Computer+Science+Fresh+Graduate;Software+Development+Enthusiast;DevOps+%26+Cloud+Computing+Passionate;AI+%26+Machine+Learning+Explorer;Always+Learning%2C+Always+Growing!" alt="Typing SVG" />
+      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Software+Engineer;DevOps+%26+Cloud+Enthusiast;AI+Integrations+Explorer;Continuous+Learner" alt="Typing SVG" />
+    </a>
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=flat-square&logo=handshake&logoColor=white" alt="Open to Work" />
+    <img src="https://img.shields.io/badge/Location-Tangerang%2C%20Indonesia-blue?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
+    <img src="https://img.shields.io/badge/Focus-Full%20Stack%20%26%20DevOps-orange?style=flat-square&logo=code&logoColor=white" alt="Focus" />
+  </p>
+
+  <p>
+    <a href="https://www.linkedin.com/in/nanda-leo-ardana-b91597220"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://github.com/dev-shiki"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="mailto:nandaleoardana@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  </p>
+</div>
+
+---
+
+### 🚀 About Me
+
+I am a **Computer Science Graduate** from **UIN Syarif Hidayatullah Jakarta** with a deep passion for building high-quality software architectures, containerized cloud environments, and intelligent systems. I specialize in bridging full-stack application development with automated Cloud/DevOps lifecycles.
+
+- 🛠️ **DevOps & Cloud**: Focus on building resilient infra using **Kubernetes**, GitOps (**ArgoCD**), and Observability stacks (**Prometheus**, **Grafana**, **Jaeger**, **Loki**).
+- 🤖 **AI & NLP**: Designing smart automation pipelines and QA systems leveraging Large Language Models and Python (FastAPI/Django).
+- 🌐 **Clean Architecture**: Practicing domain-driven design, microservices, and secure API patterns.
+
+---
+
+### 💻 Tech Stack & Skills
+
+<div align="center">
+  <p><strong>Languages & Frameworks</strong></p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,ts,py,go,react,nextjs,vue,tailwind,sass,nodejs,express,django,fastapi,hono&perline=15" alt="Languages & Frameworks" />
+  </a>
+  
+  <br/><br/>
+  
+  <p><strong>Databases & Cloud Platforms</strong></p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,mysql,redis,supabase,aws,gcp,cloudflare&perline=15" alt="Databases & Cloud" />
+  </a>
+  
+  <br/><br/>
+  
+  <p><strong>DevOps & Tooling</strong></p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,argocd,prometheus,grafana,bun,vite,git&perline=15" alt="DevOps & Tooling" />
+  </a>
+</div>
+
+---
+
+### 📈 GitHub Insights
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=dev-shiki&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-shiki&layout=compact&langs_count=7&theme=tokyonight" alt="Top Languages" />
+  
+  <br/><br/>
+  
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dev-shiki&theme=tokyonight" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dev-shiki&theme=tokyonight&hide_border=true" width="100%" alt="Contribution Graph" />
+</div>
+
+---
+
+### 💼 Professional & Academic Timeline
+
+#### 🎓 Education & Certifications
+* **UIN Syarif Hidayatullah Jakarta** | *B.S. in Computer Science* (GPA: 3.71/4.00) — *2020 - 2024*
+* **AWS Certified Cloud Practitioner** | *Amazon Web Services (AWS)* — *2024*
+
+#### 🏢 Experience
+* **Intern Software Developer** @ PT. Tech Solutions — *Jan 2024 - Jun 2024*
+  * Developed web applications using React & Node.js, improving user interactions.
+  * Implemented secure CI/CD pipelines using Docker and GitHub Actions, speeding up release cycles.
+  * Optimized legacy database queries that reduced response times by up to 40%.
+* **Freelance Full-Stack Developer** — *2023 - Present*
+  * Developed and launched 15+ custom web tools and platforms for regional clients.
+
+---
+
+### 🎯 Roadmaps & Focus
+- [x] **UIN Jakarta Graduation** — B.S. in Computer Science (GPA: 3.71)
+- [x] **AWS Certified Cloud Practitioner (CCP)**
+- [ ] **Secure Full-Time Role** — Software Engineering / DevOps
+- [ ] **AWS Solutions Architect Associate (SAA)**
+- [ ] **Master Microservices & High-Throughput System Design**
+
+---
+
+### 🌟 Fun Facts
+- 🎮 Strategy game lover.
+- ☕ Can convert caffeine into high-quality code.
+- 📚 Enthusiastic about reading about emerging technologies.
+- 🏃‍♂️ Running to keep body and mind active.
+- 🎵 Coding rhythm is powered by Lo-Fi hip hop.
+
+---
+
+### 🤝 Let's Connect!
+
+<div align="center">
+  <p>I am always open to exploring new engineering opportunities, open-source initiatives, or just talking shop about architecture!</p>
+  
+  <p>
+    <a href="mailto:nandaleoardana@gmail.com">
+      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    &nbsp;&nbsp;
+    <a href="https://www.linkedin.com/in/nanda-leo-ardana-b91597220">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
   </p>
   
-  <!-- Status Badges -->
-  <p>
-    <img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to Work" />
-    <img src="https://img.shields.io/badge/Location-Tangerang%2C%20Indonesia-blue?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
-    <img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-orange?style=for-the-badge&logo=code&logoColor=white" alt="Focus" />
-  </p>
+  <br/>
   
-  <!-- Social Media Links with Hover Effects -->
-  <p>
-    <a href="www.linkedin.com/in/nanda-leo-ardana-b91597220"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://github.com/dev-shiki"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-    <a href="mailto:nandaleoardana@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  </p>
-</div>
-
----
-
-## 🚀 About Me
-
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
-
-I'm a **fresh graduate** from **Computer Science, UIN Syarif Hidayatullah Jakarta** who is passionate about the world of technology. I have a deep interest in innovative software development, optimizing processes with **DevOps** principles, exploring the potential of **Artificial Intelligence (AI)**, and leveraging the power of **Cloud Computing**.
-
-Currently, I'm looking for opportunities to join a dynamic team and contribute to challenging projects. I'm **open to work** and ready to learn and grow together with you!
-
-### 🎯 Current Focus:
-- 🔭 Currently developing **APEX Trading System** - an AI-powered automated trading system
-- 🌱 Learning **Microservices Architecture** and **Kubernetes**
-- 👯 Open to collaboration on **Open Source** projects
----
-
-## 💻 Tech Stack & Skills
-
-### 🛠️ Programming Languages
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-</p>
-
-### 🎨 Frontend Development
-<p align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-</p>
-
-### ⚡ Backend Development
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot" />
-</p>
-
-### 🗄️ Database & Storage
-<p align="center">
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-</p>
-
-### ☁️ DevOps & Cloud
-<p align="center">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
-</p>
-
-### 🤖 AI & Machine Learning
-<p align="center">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-</p>
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-shiki&layout=compact&langs_count=7&theme=radical"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dev-shiki&theme=radical" alt="GitHub Streak" />
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dev-shiki&theme=react-dark&hide_border=true" alt="Contribution Graph" />
-</div>
-
----
-
-## 🎓 Education & Certifications
-
-<table>
-  <tr>
-    <td align="center" width="300">
-      <img src="https://img.shields.io/badge/Degree-Computer%20Science-blue?style=for-the-badge&logo=graduation-cap" />
-      <br>
-      <strong>UIN Syarif Hidayatullah Jakarta</strong>
-      <br>
-      <em>2020 - 2024 | GPA: 3.71/4.00</em>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🎯 Goals for 2025
-
-<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=dev-shiki&color=2F81F7&style=for-the-badge" alt="Profile Views" />
   
-  ```mermaid
-  graph TD
-    A[🎯 Goals 2025] --> B[🏢 Secure Full-Time Position]
-    A --> C[📚 Master Microservices]
-    A --> D[☁️ AWS Solutions Architect]
-    A --> E[🤖 AI/ML Specialization]
-    A --> F[🌟 Open Source Contributions]
-    
-    B --> B1[Join innovative tech company]
-    C --> C1[Learn Kubernetes in depth]
-    D --> D1[Get AWS certification]
-    E --> E1[Build AI-powered applications]
-    F --> F1[Contribute to 10+ projects]
-  ```
-  
-</div>
-
----
-
-## 🌟 Fun Facts
-
-<img align="right" alt="Fun Facts" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
-
-- 🎮 Gamer who loves playing strategy games
-- ☕ Coffee enthusiast - can't code without coffee!
-- 📚 Love reading about emerging technologies
-- 🏃‍♂️ Regular jogging to maintain work-life balance
-- 🎵 Coding while listening to lo-fi hip hop
-
----
-
-## 💬 Let's Connect!
-
-<div align="center">
-  
-  ### 🤝 "Collaboration is the key to innovation!"
-  
-  <p>I'm always open to discussing technology, collaborative projects, or just casual chats about coding!</p>
-  
-  <table>
-    <tr>
-      <td align="center">
-        <a href="mailto:nandaleoardana@gmail.com">
-          <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-          <br>📧 nandaleoardana@gmail.com
-        </a>
-      </td>
-      <td align="center">
-        <a href="www.linkedin.com/in/nanda-leo-ardana-b91597220">
-          <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-          <br>💼 LinkedIn Profile
-        </a>
-      </td>
-    </tr>
-  </table>
-  
-</div>
-
----
-
-<div align="center">
-  
-  ### 🙏 Thank You for Visiting!
-  
-  <img src="https://komarev.com/ghpvc/?username=dev-shiki&color=brightgreen&style=for-the-badge" alt="Profile Views" />
-  
-  <p><em>"Code is like humor. When you have to explain it, it's bad." - Cory House</em></p>
-  
-  ---
-  
-  **⭐ Star interesting repositories | 🍴 Fork to contribute | 💬 Reach out for collaboration!**
-  
+  <p><em>"Code is like humor. When you have to explain it, it's bad." — Cory House</em></p>
 </div>
