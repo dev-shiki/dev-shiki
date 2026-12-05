@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="200" viewBox="0 0 412 200" role="img" aria-label="Official MCP Registry Fleet: 7 Active Servers">
+  <title>Official MCP Registry Fleet: 7 Active Servers</title>
+  <defs>
+    <clipPath id="clip-mcp-light">
+      <rect x="1" y="1" width="410" height="198" rx="9.5"/>
+    </clipPath>
+    <radialGradient id="glow-mcp-light" cx="88%" cy="10%" r="48%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="411" height="199" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <g clip-path="url(#clip-mcp-light)">
+    <rect x="1" y="1" width="410" height="33.5" fill="#F8FAFC"/>
+    <line x1="284.5" y1="1" x2="284.5" y2="34" stroke="#E2E8F0" stroke-width="1" opacity="0.5"/><line x1="304.5" y1="1" x2="304.5" y2="34" stroke="#E2E8F0" stroke-width="1" opacity="0.5"/><line x1="324.5" y1="1" x2="324.5" y2="34" stroke="#E2E8F0" stroke-width="1" opacity="0.5"/><line x1="344.5" y1="1" x2="344.5" y2="34" stroke="#E2E8F0" stroke-width="1" opacity="0.5"/><line x1="364.5" y1="1" x2="364.5" y2="34" stroke="#E2E8F0" stroke-width="1" opacity="0.5"/><line x1="384.5" y1="1" x2="384.5" y2="34" stroke="#E2E8F0" stroke-width="1" opacity="0.5"/><line x1="404.5" y1="1" x2="404.5" y2="34" stroke="#E2E8F0" stroke-width="1" opacity="0.5"/>
+    <rect x="180" y="1" width="231" height="140" fill="url(#glow-mcp-light)"/>
+    <line x1="1" y1="34.5" x2="411" y2="34.5" stroke="#E2E8F0" stroke-width="1"/>
+  </g>
+  <text x="16" y="21.5" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="700" letter-spacing="0.3px" fill="#64748B">02 // OFFICIAL MCP REGISTRY</text>
+  <rect x="316.5" y="8.5" width="80.0" height="18.0" rx="4.0" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/><text x="356.5" y="21.2" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" font-weight="700" fill="#059669">7 ACTIVE</text>
+  
+  <circle cx="21" cy="52" r="2.5" fill="#059669"/>
+  <text x="31" y="56.0" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="600" fill="#0F172A">gh-repro</text>
+  <text x="234" y="56.0" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" fill="#475569">v0.2.0</text>
+  <rect x="318.5" y="43.5" width="78.0" height="17.0" rx="3.5" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1"/><text x="357.5" y="55.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.0" font-weight="700" fill="#0284C7">OCI/stdio</text>
+  <line x1="16" y1="64.5" x2="396" y2="64.5" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="21" cy="77" r="2.5" fill="#059669"/>
+  <text x="31" y="81.0" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="600" fill="#0F172A">ai-agent-guardrail-mcp</text>
+  <text x="234" y="81.0" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" fill="#475569">v1.0.3</text>
+  <rect x="318.5" y="68.5" width="78.0" height="17.0" rx="3.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="357.5" y="80.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.0" font-weight="700" fill="#334155">HTTP</text>
+  <line x1="16" y1="89.5" x2="396" y2="89.5" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="21" cy="102" r="2.5" fill="#059669"/>
+  <text x="31" y="106.0" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="600" fill="#0F172A">pkg-risk-radar</text>
+  <text x="234" y="106.0" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" fill="#475569">v1.0.4</text>
+  <rect x="318.5" y="93.5" width="78.0" height="17.0" rx="3.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="357.5" y="105.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.0" font-weight="700" fill="#334155">HTTP</text>
+  <line x1="16" y1="114.5" x2="396" y2="114.5" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="21" cy="127" r="2.5" fill="#059669"/>
+  <text x="31" y="131.0" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="600" fill="#0F172A">outbound-domain-preflight</text>
+  <text x="234" y="131.0" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" fill="#475569">v1.0.4</text>
+  <rect x="318.5" y="118.5" width="78.0" height="17.0" rx="3.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="357.5" y="130.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.0" font-weight="700" fill="#334155">HTTP</text>
+  <line x1="16" y1="139.5" x2="396" y2="139.5" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="21" cy="152" r="2.5" fill="#059669"/>
+  <text x="31" y="156.0" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="600" fill="#0F172A">docs-changelog-mcp</text>
+  <text x="234" y="156.0" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" fill="#475569">v1.0.2</text>
+  <rect x="318.5" y="143.5" width="78.0" height="17.0" rx="3.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="357.5" y="155.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.0" font-weight="700" fill="#334155">HTTP</text>
+  <line x1="16" y1="164.5" x2="396" y2="164.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="16" y="184" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" fill="#64748B">+ 2 more active servers under io.github.dev-shiki/*</text>
+</svg>
