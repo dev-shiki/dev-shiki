@@ -22,13 +22,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dev-shiki/gh-repro"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-1-light.svg"><img alt="gh-repro - Deterministic 1-line local reproducers from failing GitHub Actions runs" src="./assets/project-1-dark.svg" width="412"></picture></a>
-  <a href="https://github.com/dev-shiki/devops-portfolio-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-2-light.svg"><img alt="devops-portfolio-platform - Cloud-native Kubernetes GitOps platform with Argo CD and Prometheus/Grafana/Loki/Jaeger" src="./assets/project-2-dark.svg" width="412"></picture></a>
+  <a href="https://github.com/dev-shiki/gh-repro"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-1-light.svg"><img alt="gh-repro - Deterministic 1-line local reproducers from failing GitHub Actions runs" src="./assets/project-1-dark.svg" width="406"></picture></a>
+  <a href="https://github.com/dev-shiki/devops-portfolio-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-2-light.svg"><img alt="devops-portfolio-platform - Cloud-native Kubernetes GitOps platform with Argo CD and Prometheus/Grafana/Loki/Jaeger" src="./assets/project-2-dark.svg" width="406"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/dev-shiki/solana-capital-guard-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-3-light.svg"><img alt="solana-capital-guard-mcp - Pre-trade SPL Token-2022 mint extension inspector" src="./assets/project-3-dark.svg" width="412"></picture></a>
-  <a href="https://github.com/dev-shiki/manifest-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-4-light.svg"><img alt="manifest-lab - Open Agentic Web conformance auditor and sandbox" src="./assets/project-4-dark.svg" width="412"></picture></a>
+  <a href="https://github.com/dev-shiki/solana-capital-guard-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-3-light.svg"><img alt="solana-capital-guard-mcp - Pre-trade SPL Token-2022 mint extension inspector" src="./assets/project-3-dark.svg" width="406"></picture></a>
+  <a href="https://github.com/dev-shiki/manifest-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-4-light.svg"><img alt="manifest-lab - Open Agentic Web conformance auditor and sandbox" src="./assets/project-4-dark.svg" width="406"></picture></a>
 </p>
 
 <p align="center">

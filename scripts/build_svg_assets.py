@@ -674,20 +674,50 @@ def build_stack_tray(t: dict[str, str], tech_icons: list[dict[str, str]]) -> str
 """
 
 
-def bucket_count(c: int) -> int:
-    if c <= 0:
-        return 0
-    if c <= 3:
-        return 1
-    if c <= 9:
-        return 2
-    if c <= 22:
-        return 3
-    return 4
+def monotone_cubic_path(pts: list[tuple[float, float]]) -> str:
+    """Fritsch-Carlson monotone cubic Hermite spline -> SVG path 'M ... C ...' with zero overshoot."""
+    n = len(pts)
+    if n < 2:
+        return ""
+    dx = [pts[i + 1][0] - pts[i][0] for i in range(n - 1)]
+    dy = [pts[i + 1][1] - pts[i][1] for i in range(n - 1)]
+    slopes = [dy[i] / dx[i] if dx[i] != 0 else 0.0 for i in range(n - 1)]
+
+    tangents = [0.0] * n
+    tangents[0] = slopes[0]
+    tangents[-1] = slopes[-1]
+    for i in range(1, n - 1):
+        if slopes[i - 1] * slopes[i] <= 0:
+            tangents[i] = 0.0
+        else:
+            tangents[i] = (slopes[i - 1] + slopes[i]) * 0.5
+
+    for i in range(n - 1):
+        if slopes[i] == 0:
+            tangents[i] = 0.0
+            tangents[i + 1] = 0.0
+        else:
+            a = tangents[i] / slopes[i]
+            b = tangents[i + 1] / slopes[i]
+            sq = a * a + b * b
+            if sq > 9.0:
+                tau = 3.0 / (sq ** 0.5)
+                tangents[i] = tau * a * slopes[i]
+                tangents[i + 1] = tau * b * slopes[i]
+
+    cmds = [f"M {pts[0][0]:.1f} {pts[0][1]:.1f}"]
+    for i in range(n - 1):
+        h = dx[i] / 3.0
+        x1 = pts[i][0] + h
+        y1 = pts[i][1] + tangents[i] * h
+        x2 = pts[i + 1][0] - h
+        y2 = pts[i + 1][1] - tangents[i + 1] * h
+        cmds.append(f"C {x1:.1f} {y1:.1f}, {x2:.1f} {y2:.1f}, {pts[i + 1][0]:.1f} {pts[i + 1][1]:.1f}")
+    return " ".join(cmds)
 
 
 def build_activity_heatmap(t: dict[str, str], contrib_raw: dict) -> str:
-    w, h = 846, 240
+    w, h = 846, 244
     cal = contrib_raw["data"]["viewer"]["contributionsCollection"]["contributionCalendar"]
     total = cal["totalContributions"]
     weeks = cal["weeks"]
@@ -695,62 +725,101 @@ def build_activity_heatmap(t: dict[str, str], contrib_raw: dict) -> str:
     active_days = sum(
         1 for wk in weeks for d in wk["contributionDays"] if d["contributionCount"] > 0
     )
+    weekly_totals = [sum(int(d["contributionCount"]) for d in wk["contributionDays"]) for wk in weeks]
+    n_weeks = len(weekly_totals)
+    peak_wk = max(weekly_totals) if weekly_totals else 1
+    avg_wk = round(sum(weekly_totals) / max(n_weeks, 1))
+    y_max_val = 120.0
 
-    grid_x = 82
-    grid_y = 62
-    cell = 11
-    pitch = 14
+    chart_x0 = 56.0
+    chart_x1 = 816.0
+    chart_y_top = 50.0
+    chart_y_bot = 146.0
+    chart_h = chart_y_bot - chart_y_top
+    step_x = (chart_x1 - chart_x0) / max(n_weeks - 1, 1)
 
-    cells_svg: list[str] = []
+    pts: list[tuple[float, float]] = []
+    bars_svg: list[str] = []
+    peaks_svg: list[str] = []
     month_labels_svg: list[str] = []
     last_month = None
     last_month_col = -99
 
     for col_idx, wk in enumerate(weeks):
+        val = weekly_totals[col_idx]
+        px = chart_x0 + col_idx * step_x
+        clamped = min(float(val), y_max_val)
+        py = chart_y_bot - (clamped / y_max_val) * chart_h
+        pts.append((px, py))
+
+        # Subtle baseline density bar per week
+        if val > 0:
+            bh = max(3.0, (clamped / y_max_val) * 24.0)
+            bars_svg.append(
+                f'<rect x="{px - 2.2:.1f}" y="{chart_y_bot - bh:.1f}" width="4.4" height="{bh:.1f}" rx="1.5" fill="{t["emerald"]}" fill-opacity="0.18"/>'
+            )
+
+        # Sprint peak markers
+        if col_idx == n_weeks - 1:
+            peaks_svg.append(
+                f'<circle class="hm-halo" cx="{px:.1f}" cy="{py:.1f}" r="7.5" fill="{t["emerald"]}"/>'
+                f'<circle cx="{px:.1f}" cy="{py:.1f}" r="3.6" fill="{t["emerald"]}" stroke="{t["bg"]}" stroke-width="1.5"/>'
+            )
+        elif val >= 70:
+            peaks_svg.append(
+                f'<circle cx="{px:.1f}" cy="{py:.1f}" r="2.6" fill="{t["bg"]}" stroke="{t["emerald"]}" stroke-width="1.6"/>'
+            )
+
+        # Accurate month label using the majority-month day of each week (mid-week / last day)
         days = wk["contributionDays"]
         if days:
-            first_date = dt.date.fromisoformat(days[0]["date"])
-            m_name = first_date.strftime("%b")
+            anchor_day = days[min(3, len(days) - 1)]
+            m_name = dt.date.fromisoformat(anchor_day["date"]).strftime("%b")
             if m_name != last_month:
                 if col_idx - last_month_col >= 3:
-                    mx = grid_x + col_idx * pitch
                     month_labels_svg.append(
-                        f'<text x="{mx}" y="{grid_y - 8}" class="mono" font-size="10" fill="{t["muted"]}">{m_name}</text>'
+                        f'<text x="{px:.1f}" y="{chart_y_bot + 16}" text-anchor="middle" class="mono" font-size="9.5" fill="{t["muted"]}">{m_name}</text>'
                     )
                     last_month_col = col_idx
                 last_month = m_name
 
-        for d in days:
-            row_idx = int(d["weekday"])
-            cnt = int(d["contributionCount"])
-            lvl = bucket_count(cnt)
-            fill = t[f"hm_{lvl}"]
-            cx = grid_x + col_idx * pitch
-            cy = grid_y + row_idx * pitch
-            cls = ' class="hm-peak"' if lvl == 4 and col_idx >= 40 else ""
-            cells_svg.append(
-                f'<rect{cls} x="{cx}" y="{cy}" width="{cell}" height="{cell}" rx="2.5" fill="{fill}"/>'
-            )
+    curve_d = monotone_cubic_path(pts)
+    area_d = f"{curve_d} L {chart_x1:.1f} {chart_y_bot:.1f} L {chart_x0:.1f} {chart_y_bot:.1f} Z"
 
-    legend_x = 716
-    legend_cells = "".join(
-        f'<rect x="{legend_x + i * 14}" y="20" width="10" height="10" rx="2" fill="{t[f"hm_{i}"]}"/>'
-        for i in range(5)
-    )
+    grid_lines_svg = ""
+    for gv in (0, 40, 80, 120):
+        gy = chart_y_bot - (gv / y_max_val) * chart_h
+        dash = "" if gv == 0 else ' stroke-dasharray="3 4"'
+        grid_lines_svg += (
+            f'<line x1="{chart_x0}" y1="{gy:.1f}" x2="{chart_x1}" y2="{gy:.1f}" stroke="{t["divider"]}"{dash}/>'
+            f'<text x="{chart_x0 - 10}" y="{gy + 3.5:.1f}" text-anchor="end" class="mono" font-size="9.5" fill="{t["muted"]}">{gv}</text>'
+        )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none" role="img" aria-label="{total:,} GitHub contributions in the last year and credentials">
+    floored_total = (total // 10) * 10
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none" role="img" aria-label="53-Week Contribution Velocity ({floored_total}+ contributions) and credentials">
   <defs>
     {outer_shell_defs(t, 'act')}
+    <linearGradient id="vel-area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="{t['emerald']}" stop-opacity="{0.30 if t['mode'] == 'dark' else 0.22}"/>
+      <stop offset="65%" stop-color="{t['sky']}" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="{t['emerald']}" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="vel-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="{t['sky']}"/>
+      <stop offset="45%" stop-color="{t['emerald']}"/>
+      <stop offset="100%" stop-color="{t['emerald_text']}"/>
+    </linearGradient>
     <style>
       .ui {{ font-family: {UI_FONT}; }}
       .mono {{ font-family: {MONO_FONT}; }}
-      @keyframes peakGlow {{
-        0%, 100% {{ opacity: 1; }}
-        50% {{ opacity: 0.72; }}
+      @keyframes liveHalo {{
+        0%, 100% {{ opacity: 0.34; }}
+        50% {{ opacity: 0.08; }}
       }}
-      .hm-peak {{ animation: peakGlow 4.2s ease-in-out infinite; }}
+      .hm-halo {{ animation: liveHalo 3.2s ease-in-out infinite; }}
       @media (prefers-reduced-motion: reduce) {{
-        .hm-peak {{ animation: none !important; }}
+        .hm-halo {{ animation: none !important; }}
       }}
     </style>
   </defs>
@@ -760,27 +829,30 @@ def build_activity_heatmap(t: dict[str, str], contrib_raw: dict) -> str:
 
   <!-- Header -->
   <rect x="25" y="18" width="8" height="14" rx="2.5" fill="{t['emerald']}"/>
-  <text x="41" y="29.5" class="ui" font-size="14.5" font-weight="700" letter-spacing="-0.2" fill="{t['text']}">{total:,} contributions in the last year</text>
-  <text x="292" y="29.5" class="mono" font-size="11" font-weight="600" fill="{t['emerald_text']}">&#183; {active_days} active days</text>
+  <text x="41" y="29.5" class="ui" font-size="14.5" font-weight="700" letter-spacing="-0.2" fill="{t['text']}">53-Week Contribution Velocity</text>
+  <text x="266" y="29.5" class="mono" font-size="11" font-weight="600" fill="{t['emerald_text']}">&#183; {floored_total:,}+ contributions &#183; {active_days} active days</text>
 
-  <!-- Legend -->
-  <text x="{legend_x - 8}" y="28.5" text-anchor="end" class="mono" font-size="10" fill="{t['muted']}">Less</text>
-  {legend_cells}
-  <text x="821" y="28.5" text-anchor="end" class="mono" font-size="10" fill="{t['muted']}">More</text>
+  <!-- Right Telemetry Summary Pills -->
+  <rect x="615.5" y="14.5" width="96" height="22" rx="11" fill="{t['card']}" stroke="{t['card_border']}"/>
+  <text x="663.5" y="29" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="{t['sub']}">Avg {avg_wk} / wk</text>
 
-  <!-- Month & Weekday Labels + 53x7 Contribution Heatmap -->
+  <rect x="719.5" y="14.5" width="101" height="22" rx="11" fill="{t['emerald_bg']}" stroke="{t['emerald_border']}"/>
+  <text x="770" y="29" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="{t['emerald_text']}">Peak {peak_wk} / wk</text>
+
+  <!-- Velocity Area Curve + Micro-Bars -->
+  {grid_lines_svg}
+  {''.join(bars_svg)}
+  <path d="{area_d}" fill="url(#vel-area)"/>
+  <path d="{curve_d}" stroke="url(#vel-line)" stroke-width="2" stroke-linecap="round"/>
+  {''.join(peaks_svg)}
   {''.join(month_labels_svg)}
-  <text x="25" y="{grid_y + 1 * pitch + 9}" class="mono" font-size="10" fill="{t['muted']}">Mon</text>
-  <text x="25" y="{grid_y + 3 * pitch + 9}" class="mono" font-size="10" fill="{t['muted']}">Wed</text>
-  <text x="25" y="{grid_y + 5 * pitch + 9}" class="mono" font-size="10" fill="{t['muted']}">Fri</text>
-  {''.join(cells_svg)}
 
   <!-- Divider -->
-  <line x1="25" y1="172.5" x2="821" y2="172.5" stroke="{t['divider']}"/>
+  <line x1="25" y1="175.5" x2="821" y2="175.5" stroke="{t['divider']}"/>
 
   <!-- Bottom Credential & Milestone Rail -->
   <!-- 1. UIN Syarif Hidayatullah Jakarta -->
-  <g transform="translate(25, 184)">
+  <g transform="translate(25, 188)">
     <rect x="0.5" y="0.5" width="302" height="40" rx="9" fill="url(#act-card)" stroke="{t['card_border']}"/>
     <rect x="8.5" y="8.5" width="24" height="24" rx="6" fill="{t['amber_bg']}" stroke="{t['amber_border']}"/>
     <path d="M20.5 14L27 17.2L20.5 20.4L14 17.2L20.5 14ZM16.2 19V22.8C16.2 23.8 18.1 24.8 20.5 24.8C22.9 24.8 24.8 23.8 24.8 22.8V19" stroke="{t['amber']}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -789,7 +861,7 @@ def build_activity_heatmap(t: dict[str, str], contrib_raw: dict) -> str:
   </g>
 
   <!-- 2. AWS Certified Cloud Practitioner -->
-  <g transform="translate(339, 184)">
+  <g transform="translate(339, 188)">
     <rect x="0.5" y="0.5" width="236" height="40" rx="9" fill="url(#act-card)" stroke="{t['card_border']}"/>
     <rect x="8.5" y="8.5" width="24" height="24" rx="6" fill="{t['sky_bg']}" stroke="{t['sky_border']}"/>
     <path d="M20.5 13.5L25.5 15.6V19.6C25.5 22.4 23.4 24.6 20.5 25.5C17.6 24.6 15.5 22.4 15.5 19.6V15.6L20.5 13.5Z" stroke="{t['sky']}" stroke-width="1.4" stroke-linejoin="round"/>
@@ -799,7 +871,7 @@ def build_activity_heatmap(t: dict[str, str], contrib_raw: dict) -> str:
   </g>
 
   <!-- 3. Official MCP Registry -->
-  <g transform="translate(587, 184)">
+  <g transform="translate(587, 188)">
     <rect x="0.5" y="0.5" width="234" height="40" rx="9" fill="url(#act-card)" stroke="{t['card_border']}"/>
     <rect x="8.5" y="8.5" width="24" height="24" rx="6" fill="{t['emerald_bg']}" stroke="{t['emerald_border']}"/>
     <circle cx="20.5" cy="20.5" r="5.5" stroke="{t['emerald']}" stroke-width="1.5"/>
