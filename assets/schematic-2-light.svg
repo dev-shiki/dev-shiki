@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="62" viewBox="0 0 384 62" fill="none" role="img" aria-label="GitOps and OpenTelemetry cluster topology">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    @keyframes dashMove { to { stroke-dashoffset: -12; } }
+    .flow { animation: dashMove 2.2s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { .flow { animation: none !important; } }
+  </style>
+  <line x1="0" y1="6.5" x2="384" y2="6.5" stroke="#D0D7DE" stroke-width="0.75"/>
+  <rect x="2.5" y="18.5" width="76" height="32" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="40.5" y="32" text-anchor="middle" class="mono" font-size="9.2" fill="#1F2328">argo-cd</text>
+  <text x="40.5" y="44" text-anchor="middle" class="mono" font-size="8.2" fill="#C24E2B">gitops sync</text>
+
+  <path d="M79 34.5 H96 M96 22.5 V46.5 M96 22.5 H110 M96 34.5 H110 M96 46.5 H110" stroke="#6E7781" stroke-width="1"/>
+
+  <rect x="110.5" y="16.5" width="108" height="36" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="164.5" y="31" text-anchor="middle" class="mono" font-size="9.2" fill="#1F2328">k8s workloads</text>
+  <text x="164.5" y="44" text-anchor="middle" class="mono" font-size="8.2" fill="#6E7781">api &#183; worker &#183; ingress</text>
+
+  <line class="flow" x1="219" y1="34.5" x2="251" y2="34.5" stroke="#C24E2B" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <path d="M247.5 31.5 L251.5 34.5 L247.5 37.5" stroke="#C24E2B" stroke-width="1.1" fill="none"/>
+
+  <rect x="253.5" y="18.5" width="128" height="32" stroke="#1F2328" stroke-width="1"/>
+  <text x="317.5" y="32" text-anchor="middle" class="mono" font-size="9.2" fill="#1F2328">otel telemetry</text>
+  <text x="317.5" y="44" text-anchor="middle" class="mono" font-size="8.2" fill="#6E7781">prom &#183; loki &#183; jaeger</text>
+</svg>

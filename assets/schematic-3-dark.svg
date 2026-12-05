@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="62" viewBox="0 0 384 62" fill="none" role="img" aria-label="SPL Token-2022 Mint TLV byte layout">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    @keyframes dashMove { to { stroke-dashoffset: -12; } }
+    .flow { animation: dashMove 2.2s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { .flow { animation: none !important; } }
+  </style>
+  <defs>
+    <pattern id="diag-hatch-dark" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#E06C47" stroke-width="0.9" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+  <line x1="0" y1="6.5" x2="384" y2="6.5" stroke="#2A313C" stroke-width="0.75"/>
+
+  <!-- Contiguous Mint Account Byte Buffer [0..82..165..TLV] -->
+  <rect x="2.5" y="18.5" width="92" height="25" stroke="#2A313C" stroke-width="1"/>
+  <text x="48.5" y="34" text-anchor="middle" class="mono" font-size="9" fill="#9198A1">Mint [82B]</text>
+
+  <rect x="94.5" y="18.5" width="38" height="25" stroke="#2A313C" stroke-width="1"/>
+  <text x="113.5" y="34" text-anchor="middle" class="mono" font-size="9" fill="#656D76">0x02</text>
+
+  <rect x="132.5" y="18.5" width="118" height="25" stroke="#E6E2D8" stroke-width="1"/>
+  <text x="191.5" y="34" text-anchor="middle" class="mono" font-size="9" fill="#E6E2D8">TransferHook</text>
+
+  <rect x="250.5" y="18.5" width="131" height="25" fill="url(#diag-hatch-dark)" stroke="#E06C47" stroke-width="1.1"/>
+  <text x="316" y="34" text-anchor="middle" class="mono" font-size="9" font-weight="600" fill="#E6E2D8">PermDelegate</text>
+
+  <!-- Byte Offset Ruler -->
+  <text x="2.5" y="55" class="mono" font-size="8.2" fill="#656D76">0x00</text>
+  <text x="94.5" y="55" class="mono" font-size="8.2" fill="#656D76">0x52</text>
+  <text x="132.5" y="55" class="mono" font-size="8.2" fill="#656D76">TLV[0]</text>
+  <text x="381.5" y="55" text-anchor="end" class="mono" font-size="8.2" fill="#E06C47">TLV[n] &#183; guard</text>
+</svg>

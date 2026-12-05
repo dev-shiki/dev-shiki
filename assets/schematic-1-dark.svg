@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="62" viewBox="0 0 384 62" fill="none" role="img" aria-label="gh-repro pipeline schematic">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    @keyframes dashMove { to { stroke-dashoffset: -12; } }
+    .flow { animation: dashMove 2.2s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { .flow { animation: none !important; } }
+  </style>
+  <line x1="0" y1="6.5" x2="384" y2="6.5" stroke="#2A313C" stroke-width="0.75"/>
+  <rect x="2.5" y="18.5" width="96" height="32" stroke="#2A313C" stroke-width="1"/>
+  <text x="50.5" y="32" text-anchor="middle" class="mono" font-size="9.5" fill="#E6E2D8">failed run</text>
+  <text x="50.5" y="44" text-anchor="middle" class="mono" font-size="8.5" fill="#656D76">actions log</text>
+
+  <line class="flow" x1="99" y1="34.5" x2="128" y2="34.5" stroke="#E06C47" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <path d="M124.5 31.5 L128.5 34.5 L124.5 37.5" stroke="#E06C47" stroke-width="1.1" fill="none"/>
+
+  <rect x="130.5" y="18.5" width="110" height="32" stroke="#2A313C" stroke-width="1"/>
+  <text x="185.5" y="32" text-anchor="middle" class="mono" font-size="9.5" fill="#E6E2D8">8 extractors</text>
+  <text x="185.5" y="44" text-anchor="middle" class="mono" font-size="8.5" fill="#656D76">go&#183;py&#183;ts&#183;rust</text>
+
+  <line x1="241" y1="34.5" x2="269" y2="34.5" stroke="#E6E2D8" stroke-width="1"/>
+  <path d="M265.5 31.5 L269.5 34.5 L265.5 37.5" stroke="#E6E2D8" stroke-width="1" fill="none"/>
+
+  <rect x="271.5" y="18.5" width="110" height="32" stroke="#E06C47" stroke-width="1.1"/>
+  <text x="326.5" y="32" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#E6E2D8">go test -run</text>
+  <text x="326.5" y="44" text-anchor="middle" class="mono" font-size="8.5" fill="#E06C47">0 docker &#183; mcp</text>
+</svg>

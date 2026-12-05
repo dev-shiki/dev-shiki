@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="62" viewBox="0 0 384 62" fill="none" role="img" aria-label="Agentic web capability isolation boundary">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    @keyframes dashMove { to { stroke-dashoffset: -12; } }
+    .flow { animation: dashMove 2.2s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { .flow { animation: none !important; } }
+  </style>
+  <line x1="0" y1="6.5" x2="384" y2="6.5" stroke="#2A313C" stroke-width="0.75"/>
+
+  <rect x="2.5" y="18.5" width="108" height="32" stroke="#2A313C" stroke-width="1"/>
+  <text x="56.5" y="32" text-anchor="middle" class="mono" font-size="9.2" fill="#E6E2D8">host runtime</text>
+  <text x="56.5" y="44" text-anchor="middle" class="mono" font-size="8.4" fill="#656D76">manifest v0.2</text>
+
+  <line x1="111" y1="28.5" x2="263" y2="28.5" stroke="#E6E2D8" stroke-width="1"/>
+  <line x1="111" y1="41.5" x2="191" y2="41.5" stroke="#656D76" stroke-width="1" stroke-dasharray="2 2"/>
+  <text x="194" y="44.5" class="mono" font-size="9" font-weight="700" fill="#E06C47">&#215;</text>
+
+  <!-- Sandbox Isolation Wall -->
+  <line x1="191.5" y1="13" x2="191.5" y2="56" stroke="#E06C47" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <text x="187" y="23" text-anchor="end" class="mono" font-size="8" fill="#656D76">rpc</text>
+  <text x="200" y="54" class="mono" font-size="8" fill="#E06C47">origin wall</text>
+
+  <rect x="265.5" y="18.5" width="116" height="32" stroke="#2A313C" stroke-width="1"/>
+  <text x="323.5" y="32" text-anchor="middle" class="mono" font-size="9.2" fill="#E6E2D8">peer sandbox</text>
+  <text x="323.5" y="44" text-anchor="middle" class="mono" font-size="8.4" fill="#656D76">scoped capabilities</text>
+</svg>

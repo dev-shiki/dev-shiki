@@ -1,0 +1,40 @@
+name: Refresh Tenun Commit Loom
+
+on:
+  schedule:
+    - cron: "17 2 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch latest contribution calendar (when GH_STATS_TOKEN is set)
+        env:
+          GH_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "GH_STATS_TOKEN not configured; keeping committed data/contributions.json snapshot."
+            exit 0
+          fi
+          gh api graphql -f query='query { viewer { login name contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { date contributionCount weekday } } } } } }' > data/contributions.json
+
+      - name: Rebuild SVG assets
+        run: python3 scripts/build_svg_assets.py
+
+      - name: Commit updated SVGs if changed
+        run: |
+          if git diff --quiet assets/ data/; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ data/contributions.json
+          git commit -m "chore: refresh tenun commit loom"
+          git push

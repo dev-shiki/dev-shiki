@@ -1,52 +1,81 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img alt="Nanda Leo Ardana - Software Engineer (Backend, CLI Tooling & Cloud Infrastructure)" src="./assets/hero-dark.svg" width="100%">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/masthead-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/masthead-light.svg">
+  <img alt="Nanda Leo Ardana - Software Engineer (Tangerang, Indonesia)" src="./assets/masthead-dark.svg" width="100%">
+</picture>
 
 <p align="center">
-  <a href="mailto:nandaleoardana@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-email-light.svg"><img alt="Email nandaleoardana@gmail.com" src="./assets/pill-email-dark.svg" width="242"></picture></a>
-  <a href="https://www.linkedin.com/in/nanda-leo-ardana-b91597220"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-linkedin-light.svg"><img alt="LinkedIn Profile" src="./assets/pill-linkedin-dark.svg" width="136"></picture></a>
-  <a href="https://dev-shiki.github.io/portofolio-hub/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-portfolio-light.svg"><img alt="Portfolio Hub" src="./assets/pill-portfolio-dark.svg" width="162"></picture></a>
-  <a href="https://registry.modelcontextprotocol.io/?q=dev-shiki"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-mcp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-mcp-light.svg"><img alt="Official MCP Registry - 7 Active Servers" src="./assets/pill-mcp-dark.svg" width="224"></picture></a>
+  <samp>
+    <a href="mailto:nandaleoardana@gmail.com">nandaleoardana@gmail.com</a> ·
+    <a href="https://www.linkedin.com/in/nanda-leo-ardana-b91597220">linkedin</a> ·
+    <a href="https://dev-shiki.github.io/portofolio-hub/">portfolio</a> ·
+    <a href="https://registry.modelcontextprotocol.io/?q=dev-shiki">mcp-registry (7)</a>
+  </samp>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-projects-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/section-projects-light.svg">
-    <img alt="Featured Systems & Open Source" src="./assets/section-projects-dark.svg" width="100%">
-  </picture>
+<table>
+  <tr>
+    <td width="54%" valign="top">
+      <p>Hi, I'm <b>Nanda</b>. I'm a software engineer in Indonesia working mostly with Go, TypeScript, and Python.</p>
+      <p>Day to day I build local-first developer CLIs, stdio MCP servers, and GitOps-managed Kubernetes setups. Right now I'm open to backend, platform, and infrastructure engineering roles.</p>
+    </td>
+    <td width="46%" valign="top">
+
+```sh
+$ gh extension install dev-shiki/gh-repro
+$ gh repro --run 24189031
+go test -v ./internal/runner -run ^TestParse$
+```
+
+</td>
+  </tr>
+</table>
+
+#### Selected Work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/dev-shiki/gh-repro"><b>gh-repro</b></a> · <code>Go</code><br>
+      <sub>Pulls failing GitHub Actions logs and prints a single local test or lint command to reproduce the failure without Docker.</sub>
+      <br><br>
+      <a href="https://github.com/dev-shiki/gh-repro"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/schematic-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/schematic-1-light.svg"><img alt="gh-repro pipeline" src="./assets/schematic-1-dark.svg" width="100%"></picture></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/dev-shiki/devops-portfolio-platform"><b>devops-portfolio-platform</b></a> · <code>Go · K8s</code><br>
+      <sub>Cloud-native Kubernetes cluster reconciled via Argo CD and instrumented with Prometheus, Grafana, Loki, and Jaeger.</sub>
+      <br><br>
+      <a href="https://github.com/dev-shiki/devops-portfolio-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/schematic-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/schematic-2-light.svg"><img alt="GitOps cluster topology" src="./assets/schematic-2-dark.svg" width="100%"></picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/dev-shiki/solana-capital-guard-mcp"><b>solana-capital-guard-mcp</b></a> · <code>TypeScript</code><br>
+      <sub>Inspects SPL Token-2022 mint TLV extensions (transfer hooks, permanent delegates, freeze authorities) before vault interactions.</sub>
+      <br><br>
+      <a href="https://github.com/dev-shiki/solana-capital-guard-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/schematic-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/schematic-3-light.svg"><img alt="SPL Token-2022 TLV byte layout" src="./assets/schematic-3-dark.svg" width="100%"></picture></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/dev-shiki/manifest-lab"><b>manifest-lab</b></a> · <code>TypeScript</code><br>
+      <sub>Browser runtime and conformance checker for testing agentic web manifests and cross-origin permission boundaries.</sub>
+      <br><br>
+      <a href="https://github.com/dev-shiki/manifest-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/schematic-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/schematic-4-light.svg"><img alt="Capability isolation boundary" src="./assets/schematic-4-dark.svg" width="100%"></picture></a>
+    </td>
+  </tr>
+</table>
+
+<p>
+  <sub>More repos: <a href="https://github.com/dev-shiki/cortensor-release-gate">cortensor-release-gate</a> (Python pre-release QA checks) · <a href="https://github.com/dev-shiki/apify-mcp-suite">apify-mcp-suite</a> (TypeScript &amp; n8n utility workflows) · <a href="https://github.com/dev-shiki/saringlocal">saringlocal</a> (local PII redaction desk)</sub>
 </p>
 
-<p align="center">
-  <a href="https://github.com/dev-shiki/gh-repro"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-1-light.svg"><img alt="gh-repro - Deterministic 1-line local reproducers from failing GitHub Actions runs" src="./assets/project-1-dark.svg" width="406"></picture></a>
-  <a href="https://github.com/dev-shiki/devops-portfolio-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-2-light.svg"><img alt="devops-portfolio-platform - Cloud-native Kubernetes GitOps platform with Argo CD and Prometheus/Grafana/Loki/Jaeger" src="./assets/project-2-dark.svg" width="406"></picture></a>
-</p>
+#### Stack & Tooling
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+  <img alt="Go, TypeScript, Python, Kubernetes, Docker, Argo CD, Prometheus, PostgreSQL, GitHub Actions, AWS" src="./assets/stack-dark.svg" width="100%">
+</picture>
 
 <p align="center">
-  <a href="https://github.com/dev-shiki/solana-capital-guard-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-3-light.svg"><img alt="solana-capital-guard-mcp - Pre-trade SPL Token-2022 mint extension inspector" src="./assets/project-3-dark.svg" width="406"></picture></a>
-  <a href="https://github.com/dev-shiki/manifest-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-4-light.svg"><img alt="manifest-lab - Open Agentic Web conformance auditor and sandbox" src="./assets/project-4-dark.svg" width="406"></picture></a>
-</p>
-
-<p align="center">
-  <sub>Also shipping: <a href="https://github.com/dev-shiki/cortensor-release-gate"><b>cortensor-release-gate</b></a> (Python pre-release QA runner) · <a href="https://github.com/dev-shiki/apify-mcp-suite"><b>apify-mcp-suite</b></a> (TypeScript &amp; n8n utility MCP workflows) · <a href="https://github.com/dev-shiki/saringlocal"><b>saringlocal</b></a> (local PII redaction desk)</sub>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
-    <img alt="Stack & Daily Drivers - Go, TypeScript, Python, Kubernetes, Docker, Argo CD, Prometheus, PostgreSQL, GitHub Actions, AWS" src="./assets/stack-dark.svg" width="100%">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg">
-    <img alt="1,524 GitHub contributions in the last year, UIN Syarif Hidayatullah Jakarta B.S. CS, AWS Certified Cloud Practitioner" src="./assets/activity-dark.svg" width="100%">
-  </picture>
+  <sub><samp>Go · TypeScript · Python · SQL · Kubernetes · Docker · Argo CD · Prometheus · Grafana · Loki · Jaeger · PostgreSQL · Redis · AWS</samp></sub>
 </p>
