@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="224" viewBox="0 0 414 224" fill="none" role="img" aria-label="gh-repro">
+  <defs>
+    
+    <linearGradient id="p1-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D0F13"/>
+      <stop offset="100%" stop-color="#0A0C10"/>
+    </linearGradient>
+    <linearGradient id="p1-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#151921"/>
+      <stop offset="100%" stop-color="#11151C"/>
+    </linearGradient>
+    <linearGradient id="p1-shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="78%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    
+    <style>
+      .ui { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      @keyframes flowDash {
+        to { stroke-dashoffset: -16; }
+      }
+      @keyframes softPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .dash-flow { animation: flowDash 1.8s linear infinite; }
+      .pulse-node { animation: softPulse 3.2s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .dash-flow, .pulse-node { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Bevelled Outer Card -->
+  <rect x="0.5" y="2.5" width="413" height="221" rx="13" fill="#06080B"/>
+  <rect x="0.5" y="0.5" width="413" height="221" rx="13" fill="url(#p1-card)" stroke="#262C38"/>
+  <line x1="20" y1="1" x2="394" y2="1" stroke="url(#p1-shine)" stroke-width="1"/>
+
+  <!-- Card Header -->
+  <rect x="16.5" y="16.5" width="28" height="28" rx="7" fill="#0C2130" stroke="#1B4666"/>
+  <g transform="translate(22.5, 22.5)">
+    <path d="M2 3.5L6.5 8L2 12.5M8.5 13H14" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="53" y="35.5" class="ui" font-size="15" font-weight="700" letter-spacing="-0.2" fill="#F3F2EE">gh-repro</text>
+
+  <!-- Stack Tag Pill -->
+  <rect x="284.5" y="19.5" width="114" height="22" rx="11" fill="#0C2130" stroke="#1B4666"/>
+  <text x="341" y="34" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#38BDF8">Go · CLI + MCP</text>
+
+  <!-- 2-Line Crisp Description -->
+  <text x="17" y="66" class="ui" font-size="12" fill="#9CA3AF">Extracts failing GitHub Actions logs into a deterministic 1-line</text>
+  <text x="17" y="84" class="ui" font-size="12" fill="#9CA3AF">local test or lint command across Go, Python, TS, and Rust.</text>
+
+  <!-- Recessed Architecture / Product UI Stage -->
+  <rect x="14.5" y="100.5" width="385" height="107" rx="9" fill="#090B0F" stroke="#1B202B"/>
+  
+  <!-- Node 1: Failing Log -->
+  <rect x="25.5" y="113.5" width="104" height="54" rx="7" fill="#151921" stroke="#5E2131"/>
+  <circle cx="37" cy="128" r="3" fill="#FB7185"/>
+  <text x="45" y="131.5" class="mono" font-size="9.5" font-weight="700" fill="#FB7185">Actions Run</text>
+  <text x="34" y="148" class="mono" font-size="10" font-weight="600" fill="#F3F2EE">job #474773</text>
+  <text x="34" y="160" class="mono" font-size="9" fill="#6B7280">exit code 1</text>
+
+  <!-- Animated Connector 1 -->
+  <line class="dash-flow" x1="130" y1="140" x2="154" y2="140" stroke="#F59E0B" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <path d="M150 136.5L154.5 140L150 143.5" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Node 2: Multi-Toolchain Parser -->
+  <rect x="155.5" y="113.5" width="104" height="54" rx="7" fill="#151921" stroke="#543B10"/>
+  <circle cx="167" cy="128" r="3" fill="#F59E0B"/>
+  <text x="175" y="131.5" class="mono" font-size="9.5" font-weight="700" fill="#F59E0B">Log Parser</text>
+  <text x="164" y="148" class="mono" font-size="10" font-weight="600" fill="#F3F2EE">8 Toolchains</text>
+  <text x="164" y="160" class="mono" font-size="9" fill="#6B7280">Go&#183;Py&#183;TS&#183;Rust</text>
+
+  <!-- Animated Connector 2 -->
+  <line class="dash-flow" x1="260" y1="140" x2="284" y2="140" stroke="#10B981" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <path d="M280 136.5L284.5 140L280 143.5" stroke="#10B981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Node 3: 1-Line Reproducer -->
+  <rect x="285.5" y="113.5" width="103" height="54" rx="7" fill="#0C241B" stroke="#194D39"/>
+  <circle class="pulse-node" cx="297" cy="128" r="3" fill="#10B981"/>
+  <text x="305" y="131.5" class="mono" font-size="9.5" font-weight="700" fill="#34D399">Local Repro</text>
+  <text x="294" y="148" class="mono" font-size="10" font-weight="700" fill="#F3F2EE">go test -run</text>
+  <text x="294" y="160" class="mono" font-size="9" fill="#34D399">0 Docker &#183; MCP</text>
+
+  <!-- Stage Footer -->
+  <text x="26" y="193" class="mono" font-size="9.5" font-weight="600" fill="#9CA3AF">Official MCP Registry &#183; io.github.dev-shiki/gh-repro</text>
+  <text x="388" y="193" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#34D399">v0.2.0 &#8599;</text>
+    
+</svg>

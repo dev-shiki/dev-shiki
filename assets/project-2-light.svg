@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="224" viewBox="0 0 414 224" fill="none" role="img" aria-label="devops-portfolio-platform">
+  <defs>
+    
+    <linearGradient id="p2-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F4"/>
+      <stop offset="100%" stop-color="#F3EFE8"/>
+    </linearGradient>
+    <linearGradient id="p2-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FAF8F5"/>
+    </linearGradient>
+    <linearGradient id="p2-shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="78%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    
+    <style>
+      .ui { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      @keyframes flowDash {
+        to { stroke-dashoffset: -16; }
+      }
+      @keyframes softPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .dash-flow { animation: flowDash 1.8s linear infinite; }
+      .pulse-node { animation: softPulse 3.2s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .dash-flow, .pulse-node { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Bevelled Outer Card -->
+  <rect x="0.5" y="2.5" width="413" height="221" rx="13" fill="#CFC9BD"/>
+  <rect x="0.5" y="0.5" width="413" height="221" rx="13" fill="url(#p2-card)" stroke="#DFDBD2"/>
+  <line x1="20" y1="1" x2="394" y2="1" stroke="url(#p2-shine)" stroke-width="1"/>
+
+  <!-- Card Header -->
+  <rect x="16.5" y="16.5" width="28" height="28" rx="7" fill="#D1FAE5" stroke="#6EE7B7"/>
+  <g transform="translate(22.5, 22.5)">
+    <path d="M8 1.5L14 5V11L8 14.5L2 11V5L8 1.5Z" stroke="#059669" stroke-width="1.7" stroke-linejoin="round"/><circle cx="8" cy="8" r="2" fill="#059669"/>
+  </g>
+  <text x="53" y="35.5" class="ui" font-size="15" font-weight="700" letter-spacing="-0.2" fill="#15171A">devops-portfolio-platform</text>
+
+  <!-- Stack Tag Pill -->
+  <rect x="284.5" y="19.5" width="114" height="22" rx="11" fill="#D1FAE5" stroke="#6EE7B7"/>
+  <text x="341" y="34" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#047857">K8s · Argo CD</text>
+
+  <!-- 2-Line Crisp Description -->
+  <text x="17" y="66" class="ui" font-size="12" fill="#4B5563">Cloud-native Kubernetes platform reconciled via Argo CD with</text>
+  <text x="17" y="84" class="ui" font-size="12" fill="#4B5563">Prometheus, Grafana, Loki, and Jaeger observability.</text>
+
+  <!-- Recessed Architecture / Product UI Stage -->
+  <rect x="14.5" y="100.5" width="385" height="107" rx="9" fill="#F1EEE7" stroke="#E2DDD3"/>
+  
+  <!-- Left: ArgoCD GitOps Topology -->
+  <rect x="25.5" y="114.5" width="76" height="44" rx="7" fill="#D1FAE5" stroke="#6EE7B7"/>
+  <text x="63.5" y="133" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#047857">Argo CD</text>
+  <text x="63.5" y="148" text-anchor="middle" class="mono" font-size="9" fill="#15171A">&#10003; Synced</text>
+
+  <!-- Branch Lines -->
+  <path d="M102 136.5H116M116 121.5V151.5M116 121.5H128M116 136.5H128M116 151.5H128" stroke="#059669" stroke-width="1.2"/>
+
+  <!-- 3 Kubernetes Pods -->
+  <rect x="128.5" y="113.5" width="76" height="16" rx="4" fill="#FFFFFF" stroke="#DFDBD2"/>
+  <circle cx="136.5" cy="121.5" r="2.2" fill="#059669"/>
+  <text x="143" y="124.5" class="mono" font-size="8.8" font-weight="600" fill="#15171A">api-pod-01</text>
+
+  <rect x="128.5" y="132.5" width="76" height="16" rx="4" fill="#FFFFFF" stroke="#DFDBD2"/>
+  <circle cx="136.5" cy="140.5" r="2.2" fill="#059669"/>
+  <text x="143" y="143.5" class="mono" font-size="8.8" font-weight="600" fill="#15171A">worker-02</text>
+
+  <rect x="128.5" y="151.5" width="76" height="16" rx="4" fill="#FFFFFF" stroke="#DFDBD2"/>
+  <circle cx="136.5" cy="159.5" r="2.2" fill="#0284C7"/>
+  <text x="143" y="162.5" class="mono" font-size="8.8" font-weight="600" fill="#15171A">otel-trace</text>
+
+  <!-- Right: Mini Grafana Telemetry Sparkline Card -->
+  <linearGradient id="p2-area" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0284C7" stop-opacity="0.32"/>
+    <stop offset="100%" stop-color="#0284C7" stop-opacity="0.0"/>
+  </linearGradient>
+  <rect x="216.5" y="113.5" width="172" height="56" rx="7" fill="#FFFFFF" stroke="#DFDBD2"/>
+  <text x="226" y="128" class="mono" font-size="9" font-weight="700" fill="#78716C">PROMETHEUS p99</text>
+  <text x="378" y="128" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#0284C7">14.2 ms</text>
+  <path d="M226 158 C244 156, 255 142, 272 146 C289 150, 302 135, 320 139 C338 143, 352 132, 376 135 L376 163 L226 163 Z" fill="url(#p2-area)"/>
+  <path d="M226 158 C244 156, 255 142, 272 146 C289 150, 302 135, 320 139 C338 143, 352 132, 376 135" stroke="#0284C7" stroke-width="1.7" stroke-linecap="round"/>
+  <circle class="pulse-node" cx="376" cy="135" r="3" fill="#0284C7"/>
+
+  <text x="26" y="193" class="mono" font-size="9.5" font-weight="600" fill="#4B5563">Prometheus &#183; Grafana &#183; Loki &#183; Jaeger Tracing</text>
+  <text x="388" y="193" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#047857">GitOps &#8599;</text>
+    
+</svg>

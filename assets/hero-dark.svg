@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="288" viewBox="0 0 846 288" fill="none" role="img" aria-label="Nanda Leo Ardana - Software Engineer">
+  <defs>
+    
+    <linearGradient id="hero-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D0F13"/>
+      <stop offset="100%" stop-color="#0A0C10"/>
+    </linearGradient>
+    <linearGradient id="hero-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#151921"/>
+      <stop offset="100%" stop-color="#11151C"/>
+    </linearGradient>
+    <linearGradient id="hero-shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="78%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    
+    <radialGradient id="hero-glow-l" cx="0.12" cy="0.1" r="0.55">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hero-glow-r" cx="0.82" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hero-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#2A303C" fill-opacity="0.55"/>
+    </pattern>
+    <radialGradient id="hero-dot-mask-grad" cx="0.55" cy="0.35" r="0.6">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="hero-dot-mask">
+      <rect width="846" height="288" fill="url(#hero-dot-mask-grad)"/>
+    </mask>
+    <filter id="term-shadow" x="-6%" y="-6%" width="112%" height="116%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.42"/>
+    </filter>
+    <clipPath id="cmd-clip">
+      <rect class="cmd-reveal" x="473" y="63" width="235" height="20"/>
+    </clipPath>
+    <style>
+      .ui { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 0.95; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes pulseHalo {
+        0%, 100% { opacity: 0.28; }
+        50% { opacity: 0.06; }
+      }
+      @keyframes cmdType {
+        0%, 4% { width: 0px; }
+        22%, 94% { width: 235px; }
+        98%, 100% { width: 0px; }
+      }
+      @keyframes fadeStep1 {
+        0%, 22% { opacity: 0; }
+        27%, 93% { opacity: 1; }
+        97%, 100% { opacity: 0; }
+      }
+      @keyframes fadeStep2 {
+        0%, 31% { opacity: 0; }
+        36%, 93% { opacity: 1; }
+        97%, 100% { opacity: 0; }
+      }
+      @keyframes fadeStep3 {
+        0%, 42% { opacity: 0; }
+        48%, 93% { opacity: 1; }
+        97%, 100% { opacity: 0; }
+      }
+      @keyframes fadeStep4 {
+        0%, 52% { opacity: 0; }
+        58%, 93% { opacity: 1; }
+        97%, 100% { opacity: 0; }
+      }
+      @keyframes blinkCur {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .dot-live { animation: pulseDot 3.6s ease-in-out infinite; }
+      .halo-live { animation: pulseHalo 3.6s ease-in-out infinite; }
+      .cmd-reveal { animation: cmdType 15s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .step-1 { animation: fadeStep1 15s ease-out infinite; }
+      .step-2 { animation: fadeStep2 15s ease-out infinite; }
+      .step-3 { animation: fadeStep3 15s ease-out infinite; }
+      .step-4 { animation: fadeStep4 15s ease-out infinite; }
+      .cur-blink { animation: blinkCur 1.05s steps(1) infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .dot-live, .halo-live, .cmd-reveal, .step-1, .step-2, .step-3, .step-4, .cur-blink {
+          animation: none !important;
+        }
+        .cmd-reveal { width: 235px !important; }
+        .step-1, .step-2, .step-3, .step-4 { opacity: 1 !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Precision Frame -->
+  <rect x="0.5" y="0.5" width="845" height="287" rx="14" fill="url(#hero-bg)" stroke="#232832"/>
+  <rect x="0.5" y="0.5" width="845" height="287" rx="14" fill="url(#hero-glow-l)"/>
+  <rect x="0.5" y="0.5" width="845" height="287" rx="14" fill="url(#hero-glow-r)"/>
+  <rect x="1" y="1" width="844" height="286" rx="13" fill="url(#hero-dots)" mask="url(#hero-dot-mask)"/>
+  <line x1="28" y1="1" x2="818" y2="1" stroke="url(#hero-shine)" stroke-width="1"/>
+
+  <!-- Left Column: Live Availability Pill -->
+  <rect x="32.5" y="28.5" width="318" height="25" rx="12.5" fill="#0C241B" stroke="#194D39"/>
+  <circle class="halo-live" cx="47" cy="41" r="7" fill="#10B981"/>
+  <circle class="dot-live" cx="47" cy="41" r="3.5" fill="#10B981"/>
+  <text x="60" y="45" class="ui" font-size="11.5" font-weight="600" fill="#34D399">Tangerang, ID &#183; Open to Engineering Roles</text>
+
+  <!-- Identity & Craft Statement -->
+  <text x="32" y="90" class="ui" font-size="30" font-weight="800" letter-spacing="-0.7" fill="#F3F2EE">Nanda Leo Ardana</text>
+
+  <rect x="32" y="105" width="12" height="3" rx="1.5" fill="#F59E0B"/>
+  <text x="51" y="111" class="ui" font-size="13" font-weight="700" letter-spacing="0.1" fill="#F59E0B">Software Engineer &#183; Backend, CLI &amp; Cloud Infra</text>
+
+  <text x="32" y="140" class="ui" font-size="13" font-weight="400" fill="#9CA3AF">Building fast Go and TypeScript developer tools, MCP servers,</text>
+  <text x="32" y="160" class="ui" font-size="13" font-weight="400" fill="#9CA3AF">and GitOps-managed Kubernetes platforms with full telemetry.</text>
+
+  <!-- 3 Tactile Focus Micro-Cards -->
+  <g transform="translate(32, 184)">
+    <rect x="0.5" y="0.5" width="122" height="72" rx="10" fill="url(#hero-card)" stroke="#262C38"/>
+    <circle cx="14" cy="18" r="3" fill="#F59E0B"/>
+    <text x="23" y="21" class="mono" font-size="9.5" font-weight="700" fill="#6B7280">CLI &amp; AGENTS</text>
+    <text x="12" y="43" class="ui" font-size="12.5" font-weight="700" fill="#F3F2EE">Go &#183; TS &#183; Py</text>
+    <text x="12" y="60" class="ui" font-size="10.5" font-weight="500" fill="#9CA3AF">gh-repro &amp; 7 MCPs</text>
+  </g>
+
+  <g transform="translate(165, 184)">
+    <rect x="0.5" y="0.5" width="122" height="72" rx="10" fill="url(#hero-card)" stroke="#262C38"/>
+    <circle cx="14" cy="18" r="3" fill="#38BDF8"/>
+    <text x="23" y="21" class="mono" font-size="9.5" font-weight="700" fill="#6B7280">CLOUD INFRA</text>
+    <text x="12" y="43" class="ui" font-size="12.5" font-weight="700" fill="#F3F2EE">K8s &#183; Argo CD</text>
+    <text x="12" y="60" class="ui" font-size="10.5" font-weight="500" fill="#9CA3AF">GitOps &amp; AWS CCP</text>
+  </g>
+
+  <g transform="translate(298, 184)">
+    <rect x="0.5" y="0.5" width="122" height="72" rx="10" fill="url(#hero-card)" stroke="#262C38"/>
+    <circle cx="14" cy="18" r="3" fill="#10B981"/>
+    <text x="23" y="21" class="mono" font-size="9.5" font-weight="700" fill="#6B7280">TELEMETRY</text>
+    <text x="12" y="43" class="ui" font-size="12.5" font-weight="700" fill="#F3F2EE">Prom &#183; Grafana</text>
+    <text x="12" y="60" class="ui" font-size="10.5" font-weight="500" fill="#9CA3AF">Loki &amp; Jaeger</text>
+  </g>
+
+  <!-- Right Column: Ghostty / macOS Terminal Product Stage (Always Rich Obsidian for Contrast) -->
+  <g filter="url(#term-shadow)">
+    <rect x="442.5" y="24.5" width="375" height="239" rx="11" fill="#0D1017" stroke="#283040"/>
+    <path d="M443 35.5C443 29.701 447.701 25 453.5 25H806.5C812.299 25 817 29.701 817 35.5V52H443V35.5Z" fill="#151A24"/>
+    <line x1="443" y1="52.5" x2="817" y2="52.5" stroke="#252C3B"/>
+    <!-- macOS Traffic Lights -->
+    <circle cx="460" cy="38.5" r="4.5" fill="#FF5F56"/>
+    <circle cx="475" cy="38.5" r="4.5" fill="#FFBD2E"/>
+    <circle cx="490" cy="38.5" r="4.5" fill="#27C93F"/>
+    <text x="630" y="42" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#8B949E">zsh &#8212; dev-shiki/gh-repro</text>
+    <rect x="760.5" y="30.5" width="46" height="16" rx="5" fill="#0E261D" stroke="#1E4E3A"/>
+    <text x="783.5" y="41.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#34D399">v0.2.0</text>
+
+    <!-- Terminal Body -->
+    <text x="458" y="77" class="mono" font-size="11.5" font-weight="700" fill="#10B981">$</text>
+    <g clip-path="url(#cmd-clip)">
+      <text x="473" y="77" class="mono" font-size="11.5" font-weight="600" fill="#F3F4F6">gh repro --run 24189031</text>
+    </g>
+
+    <g class="step-1">
+      <text x="458" y="99" class="mono" font-size="10.5" fill="#8B949E">&#8594; job build-and-test (ubuntu-latest) &#183; 142 lines</text>
+    </g>
+
+    <g class="step-2">
+      <text x="458" y="119" class="mono" font-size="10.5" font-weight="600" fill="#FB7185">&#10005; FAIL  internal/runner/parser_test.go:84</text>
+    </g>
+
+    <!-- Synthesized Reproducer Output Box -->
+    <g class="step-3">
+      <rect x="457.5" y="133.5" width="345" height="72" rx="8" fill="#0B1F17" stroke="#1E523D"/>
+      <text x="470" y="151" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.4" fill="#34D399">&#10003; LOCAL REPRODUCER &#183; ZERO DOCKER OVERHEAD</text>
+      <text x="470" y="172" class="mono" font-size="11" font-weight="700" fill="#ECFDF5">go test -v ./internal/runner -run ^TestParse$</text>
+      <text x="470" y="192" class="mono" font-size="9.5" fill="#6EE7B7">copied &#183; Go, Pytest, Vitest, Cargo, Ruff, Mypy</text>
+    </g>
+
+    <!-- Bottom Telemetry Status Strip -->
+    <g class="step-4">
+      <rect x="457.5" y="218.5" width="184" height="28" rx="6" fill="#131823" stroke="#242C3D"/>
+      <circle cx="470" cy="232.5" r="3" fill="#38BDF8"/>
+      <text x="480" y="236" class="mono" font-size="10" font-weight="600" fill="#CBD5E1">MCP Registry &#183; Active</text>
+
+      <rect x="650.5" y="218.5" width="152" height="28" rx="6" fill="#131823" stroke="#242C3D"/>
+      <text x="662" y="236" class="mono" font-size="10" font-weight="600" fill="#F59E0B">12 OS/Arch &#183; ready</text>
+      <rect class="cur-blink" x="778" y="226" width="6" height="12" rx="1" fill="#F59E0B"/>
+    </g>
+  </g>
+</svg>
