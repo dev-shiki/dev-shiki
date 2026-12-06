@@ -19,7 +19,7 @@
       <p>Hi, I'm <b>Nanda</b>. I'm a software engineer in Indonesia working mostly with Go, TypeScript, and Python.</p>
       <p>Day to day I build local-first developer CLIs, stdio MCP servers, and GitOps-managed Kubernetes setups. Right now I'm open to backend, platform, and infrastructure engineering roles.</p>
     </td>
-    <td width="46%" valign="top">
+    <td width="46%" valign="middle">
 
 ```sh
 $ gh extension install dev-shiki/gh-repro
